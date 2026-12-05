@@ -41,7 +41,6 @@ a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
 
 .site-header a:hover {
   color: #ffd700 !important;
-  background: rgba(255, 255, 255, 0.15);
   border-radius: 6px;
 }
 
