@@ -43,20 +43,6 @@ a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
   color: #ffd700 !important;
   border-radius: 6px;
 }
-.menu-button {
-    display: inline-block;
-    background: #fff3d6;
-    color: #9b3d2b;
-    padding: 15px 35px;
-    border-radius: 50px;
-    text-decoration: none;
-}
-
-.menu-button:hover {
-    background: #7d241c;
-    color: white;
-}
-
 .site-header {
   position: sticky;
   top: 0;
